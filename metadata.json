@@ -1,0 +1,6 @@
+{
+  "name": "AK Script Solution",
+  "description": "Custom business software, dashboards, inventory management, Google Apps Script automation, CRM, billing, and responsive website development by AK Script Solution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
